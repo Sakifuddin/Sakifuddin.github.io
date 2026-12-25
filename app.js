@@ -22,7 +22,7 @@
       root.setAttribute('data-theme', theme);
       if (btn) btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0c0a12' : '#f7f1e4');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0c0a12' : '#f7f2e7');
       if (persist) {
         try { localStorage.setItem('sua-theme', theme); } catch (e) {}
       }

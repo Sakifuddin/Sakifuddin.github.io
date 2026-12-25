@@ -30,11 +30,11 @@ Built by hand with HTML, CSS and a little JavaScript. No build step, no dependen
 
 | Section | Anchor | What's in it |
 |---|---|---|
-| Hero | `#top` | Name, intro, portrait with role stickers, stats, animated waveform, scrolling roles ticker |
+| Hero | `#top` | Name, intro, portrait with role ledger, four constants (Ask · Build · Write · Grow), animated waveform, scrolling roles ticker |
 | About | `#about` | Short bio and quick facts |
-| What I do | `#focus` | Research & Code, Science & Electronics, Teaching & Video, Debate & Argument |
+| What I do | `#focus` | Research & Code, Science & Electronics, Teaching & Video, Debate & Argument — plus the sourced JDC Nationals 2026 debate record |
 | Off the keyboard | `#beyond` | The writer, the poet, the gardener |
-| Projects | `#work` | Featured example (Sound Recognition Prototype) + mini project cards + "workbench" note |
+| Projects | `#work` | Case study ledger 01 (Sound Recognition Prototype), numbered builds 02–04 and the 05 workbench note |
 | On YouTube | `#youtube` | Four video cards and channel link |
 | Contact | `#contact` | LinkedIn, GitHub, YouTube, Facebook |
 
@@ -48,10 +48,20 @@ The site is plain HTML, hosted from this repo's `main` branch. Any commit pushed
 2. Open `index.html`, find the comment `HOW TO ADD A NEW PROJECT LATER` (in the `#work` section).
 3. Copy one whole `<a class="mini-card reveal"> ... </a>` block inside `<div class="mini-grid">`, paste it, and change:
    - the `<img src="assets/...">` and its `alt` text,
+   - the index number in `<span class="mini-idx">` (the cards currently run 02, 03, 04 — use 05 next),
    - the `<span class="vtag">` label (e.g. "Web app", "Electronics build"),
    - the `<h3>` title and the one-line `<p>` description,
    - the `href` link.
+   Then update the `02 — 04` range in the `<h3 class="mini-head">` heading above the grid.
 4. Commit and push. Done — no CSS or JavaScript changes are needed.
+
+### Updating the debate record
+
+The record card in `#focus` is taken from the public JDC Nationals 2026 tab on
+Calico Tab (`https://josephitedebatingclub.calicotab.com/nat26/`). If you debate
+in another tournament and want it listed, copy the `<aside class="record reveal">`
+block (or add a second row) and update the category, team, rounds, scores and link.
+Keep the facts tied to a public tab so they stay verifiable.
 
 If a new project deserves the big spotlight card, copy the `<article class="project reveal">` block instead and swap the image, text, stats and links.
 
