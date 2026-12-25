@@ -11,8 +11,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sakif Uddin Ahmed — Student Researcher, Developer &amp; Writer</title>
-<meta name="description" content="Sakif Uddin Ahmed is a student researcher, developer, writer, poet and gardener from Dhaka, Bangladesh — hobby debater and DIY science YouTuber. Open to research collaborations and part-time projects.">
+<title>Sakif Uddin Ahmed | Official Website | Student Researcher & Developer</title>
+<meta name="description" content="Official website of Sakif Uddin Ahmed—student researcher, developer, and hobby debater from Dhaka. Exploring audio ML, DIY science, and research collaborations.">
+<meta name="keywords" content="Sakif Uddin Ahmed, Sakif Ahmed, Student Researcher, Python Developer Dhaka, DIY Science YouTuber, GDC Robert, Sound Recognition Prototype">
 <meta name="author" content="Sakif Uddin Ahmed">
 <meta name="theme-color" content="#f7f2e7">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -21,8 +22,8 @@
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Sakif Uddin Ahmed">
-<meta property="og:title" content="Sakif Uddin Ahmed — Student Researcher, Developer &amp; Writer">
-<meta property="og:description" content="Student researcher, developer, writer, poet, gardener and hobby debater from Dhaka, Bangladesh. I turn curiosity into things that work — and write, garden and debate along the way.">
+<meta property="og:title" content="Sakif Uddin Ahmed | Official Website">
+<meta property="og:description" content="Student researcher, Python developer, DIY science YouTuber and hobby debater from Dhaka, Bangladesh.">
 <meta property="og:url" content="https://sakifuddin.github.io/">
 <meta property="og:image" content="https://sakifuddin.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -32,11 +33,12 @@
 <meta property="profile:first_name" content="Sakif">
 <meta property="profile:last_name" content="Uddin Ahmed">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sakif Uddin Ahmed — Student Researcher, Developer &amp; Writer">
-<meta name="twitter:description" content="Student researcher, developer, writer, poet, gardener and hobby debater from Dhaka, Bangladesh.">
+<meta name="twitter:title" content="Sakif Uddin Ahmed | Official Website">
+<meta name="twitter:description" content="Student researcher, Python developer, DIY science YouTuber and hobby debater from Dhaka, Bangladesh.">
 <meta name="twitter:image" content="https://sakifuddin.github.io/assets/og-image.png">
 
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/channel-logo-64.png">
+<link rel="apple-touch-icon" href="assets/channel-logo.jpg">
 
 <!-- Theme + reveal bootstrap (runs before paint to avoid a flash) -->
 <script>
@@ -62,23 +64,51 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://sakifuddin.github.io/#person",
-  "name": "Sakif Uddin Ahmed",
-  "alternateName": ["Sakifuddin", "Sakif Ahmed"],
-  "url": "https://sakifuddin.github.io/",
-  "image": "https://sakifuddin.github.io/assets/portrait-400.jpg",
-  "jobTitle": "Student Researcher & Developer",
-  "description": "Student researcher, developer, hobby debater, writer, poet and gardener from Dhaka, Bangladesh.",
-  "alumniOf": { "@type": "EducationalOrganization", "name": "St. Gregory's High School & College" },
-  "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
-  "knowsAbout": ["Audio signal processing", "Machine learning", "Python", "Electronics", "Science communication", "Debate", "Writing", "Poetry", "Gardening"],
-  "sameAs": [
-    "https://github.com/Sakifuddin",
-    "https://www.youtube.com/@SakifUddinAhmed-Official",
-    "https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/",
-    "https://www.facebook.com/sakif.ahmed.1650",
-    "https://sakifuddin.github.io/sound-recognition-prototype/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sakifuddin.github.io/#website",
+      "url": "https://sakifuddin.github.io/",
+      "name": "Sakif Uddin Ahmed",
+      "description": "Official website of student researcher and developer Sakif Uddin Ahmed.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://sakifuddin.github.io/#person" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://sakifuddin.github.io/#profilepage",
+      "url": "https://sakifuddin.github.io/",
+      "name": "Sakif Uddin Ahmed — Official Website",
+      "isPartOf": { "@id": "https://sakifuddin.github.io/#website" },
+      "mainEntity": { "@id": "https://sakifuddin.github.io/#person" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sakifuddin.github.io/#person",
+      "name": "Sakif Uddin Ahmed",
+      "alternateName": ["Sakifuddin", "Sakif Ahmed"],
+      "url": "https://sakifuddin.github.io/",
+      "image": { "@type": "ImageObject", "url": "https://sakifuddin.github.io/assets/portrait-400.jpg", "caption": "Portrait of Sakif Uddin Ahmed" },
+      "jobTitle": "Student Researcher & Developer",
+      "description": "Student researcher, developer, hobby debater, and DIY science YouTuber from Dhaka, Bangladesh.",
+      "alumniOf": { "@type": "EducationalOrganization", "name": "St. Gregory's High School & College" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+      "knowsAbout": ["Audio signal processing", "Machine learning", "Python", "Electronics", "Science communication", "Debate", "Video editing", "Graphic design", "Project management", "Team leadership", "Artificial intelligence tools"],
+      "knowsLanguage": ["Bangla", "English", "Hindi"],
+      "mainEntityOfPage": { "@id": "https://sakifuddin.github.io/#profilepage" },
+      "sameAs": [
+        "https://github.com/Sakifuddin",
+        "https://www.youtube.com/@SakifUddinAhmed-Official",
+        "https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/",
+        "https://www.facebook.com/sakif.ahmed.1650"
+      ],
+      "subjectOf": {
+        "@type": "CreativeWork",
+        "name": "Sound Recognition Prototype",
+        "url": "https://sakifuddin.github.io/sound-recognition-prototype/"
+      }
+    }
   ]
 }
 </script>
@@ -90,12 +120,13 @@
 <header class="site-header" id="top">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="Sakif Uddin Ahmed — back to top">
-      <span class="brand-mark" aria-hidden="true">SA</span>
+      <span class="brand-mark" aria-hidden="true"><img src="assets/channel-logo.jpg" alt="" width="34" height="34"></span>
       <span class="brand-name">Sakif <span>Uddin Ahmed</span></span>
     </a>
 
     <nav class="nav" id="nav" aria-label="Primary">
       <a href="#about">About</a>
+      <a href="#skills">Skills</a>
       <a href="#focus">What I do</a>
       <a href="#beyond">Writing &amp; garden</a>
       <a href="#work">Projects</a>
@@ -219,11 +250,102 @@
     </div>
   </section>
 
-  <!-- ============ WHAT I DO ============ -->
-  <section class="section alt" id="focus" aria-labelledby="focus-title">
+  <!-- ============ SKILLS ============ -->
+  <section class="section alt" id="skills" aria-labelledby="skills-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">02 — What I do</p>
+        <p class="kicker">02 — Skills</p>
+        <h2 id="skills-title">What I can <em>actually do.</em></h2>
+        <p class="sub">A plain-spoken inventory of the tools I use and the things I&rsquo;m still learning &mdash; grouped the way I&rsquo;d explain them to a teammate.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card s-cobalt reveal">
+          <div class="sc-top">
+            <span class="sc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5M13.5 5l-3 14"/></svg>
+            </span>
+            <span class="sc-num">01</span>
+          </div>
+          <h3>Code &amp; AI</h3>
+          <ul class="skill-list">
+            <li><span class="sk-name">Python</span><span class="sk-tag">Intermediate</span></li>
+            <li><span class="sk-name">Other languages</span><span class="sk-tag">Basics</span></li>
+            <li><span class="sk-name">AI tools</span><span class="sk-tag">Moderate</span></li>
+          </ul>
+          <p class="skill-note">Python for scripts, data work and small machine-learning and audio experiments. I use AI tools moderately &mdash; for research, coding and editing &mdash; and check the output before trusting it.</p>
+        </article>
+
+        <article class="skill-card s-coral reveal">
+          <div class="sc-top">
+            <span class="sc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 9.5h19M7.5 5l-1.5 4.5M13 5l-1.5 4.5M18.5 5 17 9.5"/><path d="M10 13.2l4 2.3-4 2.3z"/></svg>
+            </span>
+            <span class="sc-num">02</span>
+          </div>
+          <h3>Visual craft</h3>
+          <ul class="skill-list">
+            <li><span class="sk-name">Video editing</span><span class="sk-tag">YouTube · documentary</span></li>
+            <li><span class="sk-name">Graphics</span><span class="sk-tag">Thumbnails · visuals</span></li>
+          </ul>
+          <p class="skill-note">Editing my YouTube experiments and tutorials, and an animated intro for a school research documentary; I also make the thumbnails and simple graphics that go with them.</p>
+        </article>
+
+        <article class="skill-card s-amber reveal">
+          <div class="sc-top">
+            <span class="sc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>
+            </span>
+            <span class="sc-num">03</span>
+          </div>
+          <h3>Speech &amp; languages</h3>
+          <ul class="skill-list">
+            <li><span class="sk-name">Debate</span><span class="sk-tag">Parliamentary</span></li>
+          </ul>
+          <p class="skill-sub">Languages I speak</p>
+          <ul class="lang-chips" aria-label="Languages I speak">
+            <li>Bangla</li><li>English</li><li>Hindi</li>
+          </ul>
+          <p class="skill-note">I debate in parliamentary format &mdash; building a case, taking points and rebutting on my feet. At JDC Nationals 2026 I competed with team GDC Robert.</p>
+        </article>
+
+        <article class="skill-card s-violet wide reveal">
+          <div class="sc-top">
+            <span class="sc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 19.5a6.2 6.2 0 0 1 12.4 0"/><circle cx="17.2" cy="9.5" r="2.5"/><path d="M16.5 14.7a5 5 0 0 1 4.7 4.8"/></svg>
+            </span>
+            <span class="sc-num">04</span>
+          </div>
+          <h3>Leading &amp; organising</h3>
+          <ul class="skill-list">
+            <li><span class="sk-name">Project management</span><span class="sk-tag">Plan · deliver</span></li>
+            <li><span class="sk-name">Team leadership</span><span class="sk-tag">Small teams</span></li>
+          </ul>
+          <p class="skill-note">Planning the steps of a project, keeping an eye on what comes next, and leading and coordinating small teams on research and creative work.</p>
+        </article>
+
+        <article class="skill-card s-green wide reveal">
+          <div class="sc-top">
+            <span class="sc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 12.5c0-4 2.8-7 7.5-7 0 4.2-2.8 7-7.5 7z"/><path d="M12 16c0-3.2-2.2-5.6-6-5.6 0 3.4 2.2 5.6 6 5.6z"/></svg>
+            </span>
+            <span class="sc-num">05</span>
+          </div>
+          <h3>Learning</h3>
+          <ul class="skill-list">
+            <li><span class="sk-name">New tools</span><span class="sk-tag">Self-taught</span></li>
+            <li><span class="sk-name">New topics</span><span class="sk-tag">Quick to pick up</span></li>
+          </ul>
+          <p class="skill-note">Most of what I know is self-taught. Give me an unfamiliar tool or idea and I&rsquo;ll read, experiment and ask questions until I can actually use it.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT I DO ============ -->
+  <section class="section" id="focus" aria-labelledby="focus-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">03 — What I do</p>
         <h2 id="focus-title">A few of the things I keep <em>coming back to.</em></h2>
         <p class="sub">Different tools, same instinct: understand the thing, then make a version of it that works.</p>
       </div>
@@ -310,7 +432,7 @@
   <section class="section beyond" id="beyond" aria-labelledby="beyond-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">03 — Off the keyboard</p>
+        <p class="kicker">04 — Off the keyboard</p>
         <h2 id="beyond-title">Words, verses &amp; <em>things that grow.</em></h2>
         <p class="sub">Not everything I make happens at a desk. I write to figure out what I think, poems to notice things properly, and I garden because plants are patient teachers.</p>
       </div>
@@ -356,7 +478,7 @@
   <section class="section" id="work" aria-labelledby="work-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">04 — Projects</p>
+        <p class="kicker">05 — Projects</p>
         <h2 id="work-title">A few things I've <em>built.</em></h2>
         <p class="sub">A research case study in the spotlight, plus a few more builds from the workbench.</p>
       </div>
@@ -486,7 +608,7 @@
   <section class="section alt" id="youtube" aria-labelledby="youtube-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="kicker">05 — On YouTube</p>
+        <p class="kicker">06 — On YouTube</p>
         <h2 id="youtube-title">Experiments &amp; tutorials, <em>explained simply.</em></h2>
         <p class="sub">DIY science, gadget upgrades and the occasional everyday-life tutorial — a new experiment whenever an idea strikes.</p>
       </div>
@@ -549,7 +671,7 @@
   <section class="section contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact-inner">
       <div class="reveal">
-        <p class="kicker light">06 — Contact</p>
+        <p class="kicker light">07 — Contact</p>
         <h2 id="contact-title">Let's build — or <em>argue</em> — something.</h2>
         <p class="contact-lede">I'm open to research collaborations, part-time projects, internships and conversations about physics, AI, audio, writing … or a good debate. The fastest way to reach me is LinkedIn or GitHub.</p>
       </div>

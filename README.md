@@ -32,11 +32,14 @@ Built by hand with HTML, CSS and a little JavaScript. No build step, no dependen
 |---|---|---|
 | Hero | `#top` | Name, intro, portrait with role ledger, four constants (Ask · Build · Write · Grow), animated waveform, scrolling roles ticker |
 | About | `#about` | Short bio and quick facts |
+| Skills | `#skills` | Code & AI (Python, other languages, AI tools), Visual craft (video editing, graphics), Speech & languages (debate; Bangla, English, Hindi), Leading & organising, Learning |
 | What I do | `#focus` | Research & Code, Science & Electronics, Teaching & Video, Debate & Argument — plus the sourced JDC Nationals 2026 debate record |
 | Off the keyboard | `#beyond` | The writer, the poet, the gardener |
 | Projects | `#work` | Case study ledger 01 (Sound Recognition Prototype), numbered builds 02–04 and the 05 workbench note |
 | On YouTube | `#youtube` | Four video cards and channel link |
 | Contact | `#contact` | LinkedIn, GitHub, YouTube, Facebook |
+
+Section kickers are numbered 01–07 in page order (About → Skills → What I do → Off the keyboard → Projects → On YouTube → Contact); if you add or reorder a section, update the kicker numbers to match.
 
 ## How to update the site later
 
@@ -54,6 +57,15 @@ The site is plain HTML, hosted from this repo's `main` branch. Any commit pushed
    - the `href` link.
    Then update the `02 — 04` range in the `<h3 class="mini-head">` heading above the grid.
 4. Commit and push. Done — no CSS or JavaScript changes are needed.
+
+### Updating the skills section
+
+Each card in `#skills` is an `<article class="skill-card ...">` block. Skills are
+plain `<li>` rows with a name (`.sk-name`) and a short level or use tag
+(`.sk-tag`). Keep levels honest — "Intermediate", "Basics" and "Moderate" are
+deliberate, not placeholders. The five cards sit in a 6-column grid: the first
+three span 2 columns, the last two (`wide`) span 3. If you add a sixth card,
+make it `wide` so the second row stays balanced.
 
 ### Updating the debate record
 
