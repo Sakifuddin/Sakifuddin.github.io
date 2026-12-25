@@ -1,4 +1,9 @@
-/* Sakif Uddin Ahmed — personal site interactions */
+/* ==========================================================================
+   Sakif Uddin Ahmed — personal website (https://sakifuddin.github.io/)
+   © 2026 Sakif Uddin Ahmed. All rights reserved.
+   Proprietary code — copying or reusing any part of this script needs
+   written permission. See LICENSE.
+   ========================================================================== */
 (function () {
   'use strict';
 
@@ -17,7 +22,7 @@
       root.setAttribute('data-theme', theme);
       if (btn) btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0a0d14' : '#f4f0e8');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#0c0a12' : '#f7f1e4');
       if (persist) {
         try { localStorage.setItem('sua-theme', theme); } catch (e) {}
       }
@@ -123,12 +128,13 @@
     var reduced = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
     var w = 0, h = 0, dpr = 1, bars = 0, raf = null, visible = true;
     var t0 = performance.now();
-    var colA = '#2548ff', colB = '#ff5b26';
+    var colA = '#2b3cf0', colB = '#ff6a3d', colC = '#ffc53d';
 
     function readColors() {
       var cs = getComputedStyle(document.documentElement);
-      colA = cs.getPropertyValue('--accent').trim() || colA;
-      colB = cs.getPropertyValue('--accent-2').trim() || colB;
+      colA = cs.getPropertyValue('--cobalt').trim() || colA;
+      colB = cs.getPropertyValue('--coral').trim() || colB;
+      colC = cs.getPropertyValue('--amber').trim() || colC;
     }
 
     function resize() {
@@ -165,7 +171,8 @@
 
       var grad = ctx.createLinearGradient(0, 0, w, 0);
       grad.addColorStop(0, colA);
-      grad.addColorStop(1, colB);
+      grad.addColorStop(0.55, colB);
+      grad.addColorStop(1, colC);
       ctx.fillStyle = grad;
 
       for (var i = 0; i < bars; i++) {
