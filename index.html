@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakif Uddin Ahmed — Student Researcher, Developer &amp; Hobby Debater</title>
+<meta name="description" content="Sakif Uddin Ahmed is a student researcher and developer from Dhaka, Bangladesh — builder of a sound-recognition prototype, DIY science YouTuber and hobby debater. Open to research and part-time projects.">
+<meta name="author" content="Sakif Uddin Ahmed">
+<meta name="theme-color" content="#f4f0e8">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://sakifuddin.github.io/">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Sakif Uddin Ahmed">
+<meta property="og:title" content="Sakif Uddin Ahmed — Student Researcher &amp; Developer">
+<meta property="og:description" content="Student researcher, developer, hobby debater and DIY science YouTuber from Dhaka, Bangladesh. Building things that make everyday problems a little more solvable.">
+<meta property="og:url" content="https://sakifuddin.github.io/">
+<meta property="og:image" content="https://sakifuddin.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sakif Uddin Ahmed — Student Researcher, Developer, Hobby Debater">
+<meta property="og:locale" content="en_US">
+<meta property="profile:first_name" content="Sakif">
+<meta property="profile:last_name" content="Uddin Ahmed">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sakif Uddin Ahmed — Student Researcher &amp; Developer">
+<meta name="twitter:description" content="Student researcher, developer, hobby debater and DIY science YouTuber from Dhaka, Bangladesh.">
+<meta name="twitter:image" content="https://sakifuddin.github.io/assets/og-image.png">
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<!-- Theme + reveal bootstrap (runs before paint to avoid a flash) -->
+<script>
+(function () {
+  var d = document.documentElement;
+  try {
+    var t = localStorage.getItem('sua-theme');
+    if (t === 'dark' || t === 'light') d.setAttribute('data-theme', t);
+  } catch (e) {}
+  d.classList.add('js');
+  setTimeout(function () { if (!window.__suaReady) d.classList.remove('js'); }, 2500);
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Search Console: verification meta tag goes here once you copy it from Search Console -->
+<!-- <meta name="google-site-verification" content="..."> -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sakifuddin.github.io/#person",
+  "name": "Sakif Uddin Ahmed",
+  "alternateName": ["Sakifuddin", "Sakif Ahmed"],
+  "url": "https://sakifuddin.github.io/",
+  "image": "https://sakifuddin.github.io/assets/portrait-400.jpg",
+  "jobTitle": "Student Researcher & Developer",
+  "description": "Student researcher, developer, hobby debater and DIY science YouTuber from Dhaka, Bangladesh.",
+  "alumniOf": { "@type": "EducationalOrganization", "name": "St. Gregory's High School & College" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+  "knowsAbout": ["Audio signal processing", "Machine learning", "Python", "Electronics", "Science communication", "Debate"],
+  "sameAs": [
+    "https://github.com/Sakifuddin",
+    "https://www.youtube.com/@SakifUddinAhmed-Official",
+    "https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/",
+    "https://www.facebook.com/sakif.ahmed.1650",
+    "https://sakifuddin.github.io/sound-recognition-prototype/"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="bg-decor" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Sakif Uddin Ahmed — back to top">
+      <span class="brand-mark" aria-hidden="true">SA</span>
+      <span class="brand-name">Sakif <span>Uddin Ahmed</span></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#focus">Focus</a>
+      <a href="#work">Work</a>
+      <a href="#debate">Debate</a>
+      <a href="#youtube">YouTube</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch to dark theme" title="Switch theme">
+        <svg class="ic-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8z"/></svg>
+        <svg class="ic-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M2 12h2.4M19.6 12H22M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7"/></svg>
+      </button>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Dhaka, Bangladesh · Student Researcher &amp; Developer</p>
+        <h1 id="hero-title" class="reveal">Sakif Uddin <em>Ahmed</em><span class="period" aria-hidden="true">.</span></h1>
+        <p class="lede reveal">I turn curiosity into working things — a program that <strong>recognizes 13 everyday sounds</strong>, DIY experiments on YouTube, and arguments I can defend on a debate stage.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#work">Explore my work
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@SakifUddinAhmed-Official" target="_blank" rel="noopener">Watch on YouTube
+            <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M11.5 4.5h-5M11.5 4.5v5"/></svg>
+          </a>
+        </div>
+        <ul class="socials reveal" aria-label="Profiles and social links">
+          <li><a href="https://github.com/Sakifuddin" target="_blank" rel="noopener" aria-label="GitHub — Sakifuddin" title="GitHub">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/@SakifUddinAhmed-Official" target="_blank" rel="noopener" aria-label="YouTube — @SakifUddinAhmed-Official" title="YouTube">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M15.66 4.2a2.007 2.007 0 0 0-1.41-1.42C13.03 2.44 8 2.44 8 2.44s-5.03 0-6.25.34A2.007 2.007 0 0 0 .34 4.2C0 5.42 0 7.96 0 7.96s0 2.54.34 3.76a2.007 2.007 0 0 0 1.41 1.42c1.22.34 6.25.34 6.25.34s5.03 0 6.25-.34a2.007 2.007 0 0 0 1.41-1.42c.34-1.22.34-3.76.34-3.76s0-2.54-.34-3.76zM6.4 10.36V5.56l4.2 2.4-4.2 2.4z"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/" target="_blank" rel="noopener" aria-label="LinkedIn — Sakif Uddin Ahmed" title="LinkedIn">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M14.82 0H1.18C.53 0 0 .53 0 1.18v13.64C0 15.47.53 16 1.18 16h13.64c.65 0 1.18-.53 1.18-1.18V1.18C16 .53 15.47 0 14.82 0zM4.75 13.6H2.4V6h2.35v7.6zM3.57 5.02a1.36 1.36 0 1 1 0-2.72 1.36 1.36 0 0 1 0 2.72zm10.03 8.58h-2.35V9.92c0-.88-.02-2-1.22-2-1.23 0-1.42.96-1.42 1.94v3.74H6.26V6h2.25v1.04h.03c.31-.59 1.08-1.22 2.23-1.22 2.38 0 2.82 1.57 2.82 3.6v4.18z"/></svg></a></li>
+          <li><a href="https://www.facebook.com/sakif.ahmed.1650" target="_blank" rel="noopener" aria-label="Facebook — Sakif Uddin Ahmed" title="Facebook">
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16 8.05C16 3.6 12.42 0 8 0S0 3.6 0 8.05c0 4.02 2.93 7.35 6.75 7.95v-5.62H4.72V8.05h2.03V6.28c0-2.01 1.19-3.12 3.02-3.12.87 0 1.79.16 1.79.16v1.98h-1.01c-.99 0-1.3.62-1.3 1.25v1.5h2.21l-.35 2.33H9.25V16C13.07 15.4 16 12.07 16 8.05z"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-card">
+          <span class="chip chip-1" aria-hidden="true">Independent<br>researcher</span>
+          <span class="chip chip-2" aria-hidden="true">Hobby debater</span>
+          <div class="portrait-frame">
+            <img src="assets/portrait.jpg" width="460" height="460" alt="Portrait of Sakif Uddin Ahmed" fetchpriority="high">
+          </div>
+          <p class="status-pill"><span class="pulse" aria-hidden="true"></span> Open to research &amp; part-time projects</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="wave-strip reveal" aria-hidden="true"><canvas id="wave"></canvas></div>
+      <dl class="stats reveal">
+        <div><dt>13</dt><dd>Sounds a model of mine can recognise</dd></div>
+        <div><dt>75.3<span>%</span></dt><dd>Test accuracy · 424 voice samples</dd></div>
+        <div><dt>17</dt><dd>Videos on my YouTube channel</dd></div>
+        <div><dt>4<span>+</span></dt><dd>Debate fests, including international</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="section-head reveal">
+        <p class="kicker">01 — About</p>
+        <h2 id="about-title">Student by day, <em>builder</em> by instinct.</h2>
+      </div>
+      <div class="about-body">
+        <p class="lead reveal">I'm Sakif Uddin Ahmed — a student at St. Gregory's High School &amp; College in Dhaka, Bangladesh, and a researcher at heart.</p>
+        <p class="reveal">I like questions that start with <em>“what if I build it myself?”</em> — whether that's a program that learns to hear, a hydrogen cell assembled from plastic bottles, or a video that explains an idea in plain language. Most of what I know comes from trying, breaking things, and trying again.</p>
+        <p class="reveal">On the technical side I work as an <strong>independent researcher and developer</strong>: Python, audio signal processing, classical machine learning, and whatever electronics I can get my hands on. My math-fair project — a <a href="#work">sound-recognition prototype</a> built with FFT, MFCC features and a KNN classifier — taught me how much physics and math hides inside a single second of audio.</p>
+        <p class="reveal">Off the keyboard I'm a <strong>hobby debater</strong> and a <strong>YouTuber</strong>. Debate keeps me honest about arguments; making videos keeps me honest about explanations. I'm currently looking for research collaborations, part-time projects and mentorship as I work towards a PhD and a career doing science that helps people.</p>
+        <ul class="about-facts reveal">
+          <li><span>Based in</span>Dhaka, Bangladesh</li>
+          <li><span>Studying at</span>St. Gregory's High School &amp; College</li>
+          <li><span>Working on</span>Audio ML, DIY science &amp; science communication</li>
+          <li><span>Open to</span>Research, part-time projects &amp; internships</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOCUS ============ -->
+  <section class="section alt" id="focus" aria-labelledby="focus-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">02 — What I do</p>
+        <h2 id="focus-title">Four things I keep <em>coming back to.</em></h2>
+        <p class="sub">Different tools, same instinct: understand the thing, then make a version of it that works.</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-card reveal">
+          <span class="num">01</span>
+          <span class="ficon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 10v4M7 6v12M11 3v18M15 8v8M19 10.5v3"/></svg>
+          </span>
+          <h3>Audio &amp; Machine Learning</h3>
+          <p>FFT, spectrograms, MFCCs and simple classifiers — teaching small models to hear the difference between “stop”, “go” and a clap.</p>
+          <p class="tags">Python · librosa · scikit-learn</p>
+        </article>
+        <article class="focus-card reveal">
+          <span class="num">02</span>
+          <span class="ficon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5z"/></svg>
+          </span>
+          <h3>Science &amp; Electronics</h3>
+          <p>DIY experiments on video: extracting hydrogen from water, rebuilding chargers out of scraps, and making cheap gadgets run for days.</p>
+          <p class="tags">Hands-on builds · experiments</p>
+        </article>
+        <article class="focus-card reveal">
+          <span class="num">03</span>
+          <span class="ficon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="3.5"/><path d="M10 9.2l5 2.8-5 2.8z"/></svg>
+          </span>
+          <h3>Teaching &amp; Video</h3>
+          <p>Experiments and educational content made for curious people — no jargon, no gatekeeping, just “here's how it actually works”.</p>
+          <p class="tags">YouTube · 17 videos and counting</p>
+        </article>
+        <article class="focus-card reveal">
+          <span class="num">04</span>
+          <span class="ficon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h11a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H9.5L6 16.5v-3H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2z"/><path d="M20 10h.5a1.5 1.5 0 0 1 1.5 1.5V15a1.5 1.5 0 0 1-1.5 1.5H20v2.5l-3-2.5h-3"/></svg>
+          </span>
+          <h3>Debate &amp; Argument</h3>
+          <p>4+ debate festivals, including international ones. Thinking on my feet, structuring an idea, and listening for what isn't being said.</p>
+          <p class="tags">Hobby · public speaking</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">03 — Selected work</p>
+        <h2 id="work-title">A computer that <em>learns to hear.</em></h2>
+      </div>
+
+      <article class="project reveal">
+        <div class="project-media">
+          <span class="ribbon">Math-fair project</span>
+          <span class="annot" aria-hidden="true">fig. 01 — sound → features → prediction</span>
+          <div class="browser">
+            <div class="browser-bar" aria-hidden="true">
+              <span class="bdot"></span><span class="bdot"></span><span class="bdot"></span>
+              <span class="burl">localhost:5000 — live dashboard</span>
+            </div>
+            <img src="assets/project-dashboard.png" width="2000" height="400" alt="Live dashboard of the Sound Recognition Prototype showing waveform, frequency spectrum, spectrogram and prediction" loading="lazy">
+          </div>
+          <p class="media-cap">Live dashboard — waveform · spectrum · spectrogram · prediction</p>
+        </div>
+        <div class="project-body">
+          <div class="project-main">
+            <p class="kicker small">Sound Recognition Prototype</p>
+            <h3>Teaching a computer to <em>hear.</em></h3>
+            <p class="project-desc">The idea was simple: take a second of sound, turn it into numbers a machine can learn from, and ask it what it heard. The prototype recognises <strong>13 everyday sounds and words</strong> — from “hello” and “stop” to a clap, a whistle or a hum — with a browser dashboard that shows the waveform, spectrum and spectrogram live.</p>
+            <ul class="chips" aria-label="Technologies">
+              <li>Python</li><li>librosa</li><li>MFCC</li><li>FFT</li><li>KNN</li><li>scikit-learn</li><li>Vosk</li>
+            </ul>
+            <p class="project-note">Also inside: a live microphone dashboard, a 339-sample training / 85-sample test split, and an offline voice assistant built on Vosk that understands commands like “go”, “stop”, “left” and “right”.</p>
+          </div>
+          <aside class="project-side" aria-label="Project facts and links">
+            <dl class="project-stats">
+              <div><dt>75.3%</dt><dd>test accuracy</dd></div>
+              <div><dt>13</dt><dd>sound classes</dd></div>
+              <div><dt>424</dt><dd>voice samples</dd></div>
+              <div><dt>20</dt><dd>MFCC features</dd></div>
+            </dl>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://sakifuddin.github.io/sound-recognition-prototype/" target="_blank" rel="noopener">Open the case study
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M11.5 4.5h-5M11.5 4.5v5"/></svg>
+              </a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/Sakifuddin/sound-recognition-prototype" target="_blank" rel="noopener">View code on GitHub
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M11.5 4.5h-5M11.5 4.5v5"/></svg>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ DEBATE ============ -->
+  <section class="section alt" id="debate" aria-labelledby="debate-title">
+    <div class="wrap debate-grid">
+      <div class="debate-copy">
+        <p class="kicker reveal">04 — Debate</p>
+        <h2 id="debate-title" class="reveal">Off the keyboard: <em>debate.</em></h2>
+        <p class="reveal">Debating is my favourite hobby that isn't a screen. It has taken me to <strong>4+ debate festivals, including international ones</strong>, and taught me to build an argument, listen for what isn't said, and stay calm when the rebuttal is already coming.</p>
+        <p class="reveal">I don't debate because I like winning (though it's nice). I debate because it's the fastest way to find out whether an idea actually holds up once someone smarter than you pushes back on it.</p>
+        <ul class="ticks reveal">
+          <li>4+ debate festivals — national and international</li>
+          <li>Team GDC Robert — Josephite Debating Club Nationals 2026</li>
+          <li>Debated alongside Srijon Saha &amp; Mikael Fahmi</li>
+          <li>Will happily debate anything — even whether the tab is a social construct</li>
+        </ul>
+      </div>
+      <aside class="debate-card reveal" aria-label="Debate snapshot">
+        <p class="mono-label">// debate snapshot</p>
+        <dl class="dc-rows">
+          <div><dt>Festivals</dt><dd>4+ <small>incl. international</small></dd></div>
+          <div><dt>2026</dt><dd>Josephite Debating Club Nationals <small>team GDC Robert</small></dd></div>
+          <div><dt>Teammates</dt><dd>Srijon Saha &amp; Mikael Fahmi</dd></div>
+          <div><dt>What I get from it</dt><dd>Thinking on my feet. Losing gracefully. Explaining clearly.</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ YOUTUBE ============ -->
+  <section class="section" id="youtube" aria-labelledby="youtube-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">05 — On YouTube</p>
+        <h2 id="youtube-title">Experiments &amp; tutorials, <em>explained simply.</em></h2>
+        <p class="sub">I make videos about things I want to understand — DIY science, gadgets rebuilt from scraps, and tutorials that skip the jargon.</p>
+      </div>
+      <div class="video-grid">
+        <a class="video-card reveal" href="https://youtu.be/EL4Pc9a13O0" target="_blank" rel="noopener">
+          <div class="video-thumb">
+            <img src="assets/yt-fan.jpg" width="640" height="360" alt="Thumbnail: I Upgraded a Cheap Mini Fan &amp; It Runs for DAYS!" loading="lazy">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M4.5 2.8v10.4L13 8 4.5 2.8z"/></svg></span>
+          </div>
+          <div class="video-meta">
+            <span class="vtag">DIY experiment</span>
+            <h3>I Upgraded a Cheap Mini Fan &amp; It Runs for DAYS!</h3>
+            <p>A scrap-built battery upgrade that keeps a tiny desk fan spinning for days.</p>
+          </div>
+        </a>
+        <a class="video-card reveal" href="https://youtu.be/cS0a0qI4Zh4" target="_blank" rel="noopener">
+          <div class="video-thumb">
+            <img src="assets/yt-charger.jpg" width="640" height="360" alt="Thumbnail: I Made a Universal Magnetic Charger out of Scraps!" loading="lazy">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M4.5 2.8v10.4L13 8 4.5 2.8z"/></svg></span>
+          </div>
+          <div class="video-meta">
+            <span class="vtag">Build</span>
+            <h3>I Made a Universal Magnetic Charger out of Scraps!</h3>
+            <p>A tiny magnetic charger built from an old cell holder and leftover parts.</p>
+          </div>
+        </a>
+        <a class="video-card reveal" href="https://youtu.be/oHuO-gvPdrM" target="_blank" rel="noopener">
+          <div class="video-thumb">
+            <img src="assets/yt-hydrogen.jpg" width="640" height="360" alt="Thumbnail: Development of Hydrogen Power-Plant, Episode 1" loading="lazy">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M4.5 2.8v10.4L13 8 4.5 2.8z"/></svg></span>
+          </div>
+          <div class="video-meta">
+            <span class="vtag">Science series</span>
+            <h3>Development of Hydrogen Power-Plant — Episode 1</h3>
+            <p>Extracting hydrogen from water at home and putting it to work, step by step.</p>
+          </div>
+        </a>
+        <a class="video-card reveal" href="https://youtu.be/5Bj1T1ISHZE" target="_blank" rel="noopener">
+          <div class="video-thumb">
+            <img src="assets/yt-terrarium.jpg" width="640" height="360" alt="Thumbnail: Earth inside an Earth — building a terrarium" loading="lazy">
+            <span class="play" aria-hidden="true"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor"><path d="M4.5 2.8v10.4L13 8 4.5 2.8z"/></svg></span>
+          </div>
+          <div class="video-meta">
+            <span class="vtag">Experiment</span>
+            <h3>Earth Inside an Earth: Building a Terrarium</h3>
+            <p>A sealed glass world with its own rain, plants and tiny ecosystem.</p>
+          </div>
+        </a>
+      </div>
+      <div class="yt-cta reveal">
+        <p><strong>17 videos and counting</strong> — experiments, tutorials and “wait, can I actually build that?” moments.</p>
+        <a class="btn btn-ghost btn-sm" href="https://www.youtube.com/@SakifUddinAhmed-Official" target="_blank" rel="noopener">Visit @SakifUddinAhmed-Official
+          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M11.5 4.5h-5M11.5 4.5v5"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <div class="reveal">
+        <p class="kicker light">06 — Contact</p>
+        <h2 id="contact-title">Let's build — or <em>argue</em> — something.</h2>
+        <p class="contact-lede">I'm open to research collaborations, part-time projects, internships and conversations about physics, AI, audio … or a good debate. The fastest way to reach me is LinkedIn or GitHub.</p>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-card reveal" href="https://www.linkedin.com/in/sakif-uddin-ahmed-b3b497418/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M14.82 0H1.18C.53 0 0 .53 0 1.18v13.64C0 15.47.53 16 1.18 16h13.64c.65 0 1.18-.53 1.18-1.18V1.18C16 .53 15.47 0 14.82 0zM4.75 13.6H2.4V6h2.35v7.6zM3.57 5.02a1.36 1.36 0 1 1 0-2.72 1.36 1.36 0 0 1 0 2.72zm10.03 8.58h-2.35V9.92c0-.88-.02-2-1.22-2-1.23 0-1.42.96-1.42 1.94v3.74H6.26V6h2.25v1.04h.03c.31-.59 1.08-1.22 2.23-1.22 2.38 0 2.82 1.57 2.82 3.6v4.18z"/></svg>
+          <span class="cc-name">LinkedIn</span>
+          <span class="cc-handle">sakif-uddin-ahmed</span>
+        </a>
+        <a class="contact-card reveal" href="https://github.com/Sakifuddin" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span class="cc-name">GitHub</span>
+          <span class="cc-handle">@Sakifuddin</span>
+        </a>
+        <a class="contact-card reveal" href="https://www.youtube.com/@SakifUddinAhmed-Official" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M15.66 4.2a2.007 2.007 0 0 0-1.41-1.42C13.03 2.44 8 2.44 8 2.44s-5.03 0-6.25.34A2.007 2.007 0 0 0 .34 4.2C0 5.42 0 7.96 0 7.96s0 2.54.34 3.76a2.007 2.007 0 0 0 1.41 1.42c1.22.34 6.25.34 6.25.34s5.03 0 6.25-.34a2.007 2.007 0 0 0 1.41-1.42c.34-1.22.34-3.76.34-3.76s0-2.54-.34-3.76zM6.4 10.36V5.56l4.2 2.4-4.2 2.4z"/></svg>
+          <span class="cc-name">YouTube</span>
+          <span class="cc-handle">@SakifUddinAhmed-Official</span>
+        </a>
+        <a class="contact-card reveal" href="https://www.facebook.com/sakif.ahmed.1650" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16 8.05C16 3.6 12.42 0 8 0S0 3.6 0 8.05c0 4.02 2.93 7.35 6.75 7.95v-5.62H4.72V8.05h2.03V6.28c0-2.01 1.19-3.12 3.02-3.12.87 0 1.79.16 1.79.16v1.98h-1.01c-.99 0-1.3.62-1.3 1.25v1.5h2.21l-.35 2.33H9.25V16C13.07 15.4 16 12.07 16 8.05z"/></svg>
+          <span class="cc-name">Facebook</span>
+          <span class="cc-handle">Sakif Uddin Ahmed</span>
+        </a>
+      </div>
+      <p class="contact-foot reveal">Dhaka, Bangladesh · UTC+6 · Usually replies within a day</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Sakif Uddin Ahmed. Built by hand with HTML, CSS and a little JavaScript.</p>
+    <p class="footer-links"><a href="https://github.com/Sakifuddin/Sakifuddin.github.io" target="_blank" rel="noopener">Source</a><span aria-hidden="true">·</span><a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
