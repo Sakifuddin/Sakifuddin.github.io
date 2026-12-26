@@ -451,6 +451,34 @@ h2 em{font-style:italic;color:var(--cobalt)}
 .record-rounds .ro{grid-area:ro;font-size:.82rem;font-weight:500;line-height:1.3;color:var(--ink)}
 .record-note{margin-top:14px;font-size:.76rem;line-height:1.6;color:var(--muted)}
 
+/* BTV debate gallery — visual but deliberately compact */
+.btv-media{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(180px,.7fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px;height:390px}
+.btv-feature,.btv-speech,.btv-selfie{position:relative;margin:0;overflow:hidden;border-radius:16px;border:1px solid var(--line);background:var(--paper-2)}
+.btv-feature{grid-row:1/-1}
+.btv-feature img,.btv-speech img,.btv-selfie img{width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.75,.25,1),filter .35s}
+.btv-feature::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(10,10,18,.72));pointer-events:none}
+.btv-feature:hover img,.btv-speech:hover img,.btv-selfie:hover img{transform:scale(1.025)}
+.btv-play{position:absolute;z-index:2;left:18px;bottom:72px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;padding-left:2px;background:#fff;color:#17131f;box-shadow:0 12px 28px rgba(0,0,0,.22);transition:transform .25s,background .25s}
+.btv-feature:hover .btv-play{transform:scale(1.07);background:var(--amber)}
+.btv-feature-label{position:absolute;z-index:2;left:18px;right:18px;bottom:16px;color:#fff;font-family:var(--sans);font-size:.82rem;font-weight:650}
+.btv-feature-label small{display:block;margin-bottom:2px;font-family:var(--mono);font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.76)}
+.btv-speech figcaption,.btv-selfie figcaption{position:absolute;left:10px;bottom:9px;padding:5px 8px;border-radius:999px;background:rgba(12,10,18,.72);color:#fff;font-size:.62rem;font-weight:600;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+
+/* A small staged entrance; it stays out of the way after the card is visible */
+html.js .btv-media:not(.in) .btv-feature,
+html.js .btv-media:not(.in) .btv-speech,
+html.js .btv-media:not(.in) .btv-selfie{opacity:0;transform:translateY(12px) scale(.985)}
+html.js .btv-media .btv-feature,
+html.js .btv-media .btv-speech,
+html.js .btv-media .btv-selfie{transition:opacity .6s ease,transform .6s cubic-bezier(.2,.75,.25,1)}
+html.js .btv-media.in .btv-speech{transition-delay:.09s}
+html.js .btv-media.in .btv-selfie{transition-delay:.16s}
+
+.project-random-photo{margin:0 0 14px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--paper-2)}
+.project-random-photo img{width:100%;height:230px;object-fit:contain;background:var(--paper-2);transition:transform .55s cubic-bezier(.2,.75,.25,1)}
+.project-random-photo:hover img{transform:scale(1.018)}
+.project-random-photo figcaption{padding:8px 10px;font-family:var(--mono);font-size:.62rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+
 /* ============ Future plans ============ */
 .plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .plan-card{
@@ -759,6 +787,7 @@ html.js .reveal.in{opacity:1;translate:0 0}
   .contact-card:first-child{grid-column:1 / -1}
 }
 @media (max-width:900px){
+  .btv-media{grid-template-columns:minmax(0,1.45fr) minmax(150px,.55fr);height:350px}
   .constants{grid-template-columns:1fr 1fr;padding-bottom:32px}
   .constant{padding:22px 20px 0}
   .constant:nth-child(odd){border-left:0;padding-left:0}
@@ -793,6 +822,11 @@ html.js .reveal.in{opacity:1;translate:0 0}
   .project-body{padding:24px 20px 28px}
 }
 @media (max-width:560px){
+  .btv-media{grid-template-columns:1fr 1fr;grid-template-rows:220px 150px;height:auto}
+  .btv-feature{grid-column:1/-1;grid-row:auto}
+  .btv-speech,.btv-selfie{min-height:150px}
+  .btv-play{bottom:58px;width:42px;height:42px}
+  .btv-feature-label{bottom:13px}
   .wrap{padding:0 18px}
   .brand{font-size:.9rem;gap:9px}
   .brand-mark{width:31px;height:31px;font-size:.98rem}

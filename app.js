@@ -236,6 +236,32 @@
     if (reduced.addEventListener) reduced.addEventListener('change', start);
   })();
 
+  /* ---------- Back to top ---------- */
+  function scrollPageToTop(event) {
+    if (event) event.preventDefault();
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Scroll the actual document viewport immediately, then prefer smooth scrolling
+    // when motion is allowed. Writing to both document roots covers every browser mode.
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+    window.scrollTo({ top: 0, left: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  }
+
+  document.querySelectorAll('a[href="#top"]').forEach(function (link) {
+    link.addEventListener('click', scrollPageToTop);
+  });
+
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[href="#top"]');
+    if (link) scrollPageToTop(event);
+  });
+
   /* ---------- Footer year ---------- */
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
