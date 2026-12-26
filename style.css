@@ -451,6 +451,35 @@ h2 em{font-style:italic;color:var(--cobalt)}
 .record-rounds .ro{grid-area:ro;font-size:.82rem;font-weight:500;line-height:1.3;color:var(--ink)}
 .record-note{margin-top:14px;font-size:.76rem;line-height:1.6;color:var(--muted)}
 
+/* ============ Future plans ============ */
+.plan-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plan-card{
+  position:relative;display:flex;flex-direction:column;padding:28px 28px 22px;
+  background:var(--surface);border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow-md);overflow:hidden;
+  transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s,border-color .28s;
+}
+.plan-card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--cobalt)}
+.plan-card::after{content:"";position:absolute;top:-40px;right:-40px;width:130px;height:130px;border-radius:50%;background:var(--cobalt-soft);opacity:.45;pointer-events:none}
+.plan-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--cobalt)}
+.plan-num{
+  position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;margin-bottom:18px;border-radius:10px;
+  font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.08em;
+  color:var(--cobalt);background:var(--cobalt-soft);
+}
+.plan-card h3{
+  position:relative;z-index:1;font-family:var(--serif);font-weight:400;
+  font-size:clamp(1.45rem,2.3vw,1.8rem);line-height:1.1;letter-spacing:-.01em;
+  color:var(--ink);margin-bottom:12px;
+}
+.plan-card p{position:relative;z-index:1;color:var(--muted);font-size:.9rem;line-height:1.72;margin-bottom:18px}
+.plan-card .plan-tags{
+  margin-top:auto;padding-top:14px;margin-bottom:0;border-top:1px solid var(--line-2);
+  font-family:var(--mono);font-size:.57rem;font-weight:500;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--faint);
+}
+
 /* ============ Writing & garden (beyond) ============ */
 .beyond{
   position:relative;overflow:hidden;color:#f5f0e6;
@@ -664,6 +693,7 @@ h2 em{font-style:italic;color:var(--cobalt)}
 }
 .contact-card svg{color:#ffd166;margin-bottom:18px}
 .contact-card:hover{transform:translateY(-3px);background:rgba(245,240,230,.16);border-color:rgba(245,240,230,.55)}
+.contact-card:first-child{grid-column:span 2}
 .cc-name{font-weight:600;font-size:.97rem;color:#f7f2e7}
 .cc-handle{font-family:var(--mono);font-size:.63rem;letter-spacing:.03em;color:rgba(245,240,230,.74);overflow-wrap:anywhere}
 .contact-foot{margin-top:28px;font-family:var(--mono);font-size:.63rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(245,240,230,.6)}
@@ -726,6 +756,7 @@ html.js .reveal.in{opacity:1;translate:0 0}
   .project-links{flex-direction:row;flex-wrap:wrap}
   .project-links .btn{flex:1 1 200px}
   .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact-card:first-child{grid-column:1 / -1}
 }
 @media (max-width:900px){
   .constants{grid-template-columns:1fr 1fr;padding-bottom:32px}
@@ -752,7 +783,7 @@ html.js .reveal.in{opacity:1;translate:0 0}
   .mini-grid{grid-template-columns:1fr;gap:16px}
 }
 @media (max-width:720px){
-  .focus-grid,.video-grid{grid-template-columns:1fr}
+  .focus-grid,.video-grid,.plan-grid{grid-template-columns:1fr}
   .skills-grid{grid-template-columns:1fr}
   .skill-card.s-green{grid-column:auto}
   .about-facts{grid-template-columns:1fr}
@@ -803,6 +834,7 @@ html.js .reveal.in{opacity:1;translate:0 0}
   .wb-spark{width:42px;height:42px;border-radius:12px;font-size:1.2rem}
   .video-meta{padding:16px 16px 18px}
   .contact-grid{grid-template-columns:1fr}
+  .contact-card:first-child{grid-column:auto}
   .contact-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:18px}
   .contact-card svg{margin-bottom:0}
   .contact-card .cc-name{flex:none}
